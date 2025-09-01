@@ -82,9 +82,7 @@ For this assignment, we configured a new user and created a basic web server on 
 
 - From here, I should see an Apache default test page, via Lynx!
 
-Submit Screen Capture of curl's command output
-
-Submit screen capture of Apache’s Test Page
+![](https://github.com/user-attachments/assets/50240e34-35f7-447d-8d2b-b62fc9f10dce)
 
 ** This concludes my work for this assignment!**
 
