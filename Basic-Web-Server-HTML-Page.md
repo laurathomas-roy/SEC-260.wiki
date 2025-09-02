@@ -90,14 +90,13 @@ For this assignment, we configured a new user and created a basic web server on 
 
 `sudo vi index.html`
 
-![html]("https://github.com/user-attachments/assets/b0b6fda9-c3fa-471b-b5cd-5e030d074829")
+![html](https://github.com/user-attachments/assets/b0b6fda9-c3fa-471b-b5cd-5e030d074829)
 
 [VI cheat sheet](https://champlain.instructure.com/courses/2477440/files/362435307/download?wrap=1)
 
 - refresh and enjoy your new web page!
 
-![finished page]("https://github.com/user-attachments/assets/ae587046-763c-4844-934f-299176f4847a")
-
+![finished page](https://github.com/user-attachments/assets/ae587046-763c-4844-934f-299176f4847a)
 
 **This concludes my work for this assignment!**
 
