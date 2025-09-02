@@ -1,4 +1,4 @@
-# Basic Web Server
+# Basic Web Server/HTML Page
 
 For this assignment, we configured a new user and created a basic web server on our Rocky Linux VM (proxmox!)
 
@@ -84,7 +84,22 @@ For this assignment, we configured a new user and created a basic web server on 
 
 ![](https://github.com/user-attachments/assets/50240e34-35f7-447d-8d2b-b62fc9f10dce)
 
-** This concludes my work for this assignment!**
+### Creating a HTML Page
+
+- navigate to /var/www/html
+
+`sudo vi index.html`
+
+![html]("https://github.com/user-attachments/assets/b0b6fda9-c3fa-471b-b5cd-5e030d074829")
+
+[VI cheat sheet](https://champlain.instructure.com/courses/2477440/files/362435307/download?wrap=1)
+
+- refresh and enjoy your new web page!
+
+![finished page]("https://github.com/user-attachments/assets/ae587046-763c-4844-934f-299176f4847a")
+
+
+**This concludes my work for this assignment!**
 
 # Important Notes
 - make sure to take snapshots!
