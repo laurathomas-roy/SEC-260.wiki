@@ -5,8 +5,7 @@ This is my Wiki for SEC-260!
 * 
 
 ## Module 2 - 
-* [[Basic Web Server]]
-* [[Basic HTML Page]]
+* [[Basic Web Server HTML Page]]
 * [[Intro to HTTP 1.1 RFC 2068]]
 
 ## Module 3 - 
