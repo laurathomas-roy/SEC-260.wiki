@@ -1,18 +1,18 @@
 # Network Protocols
 This is my Wiki for SEC-260!
 
-## Module 1 - 
+## Module 1: HTML and VI 
 * [[Basic Web Server HTML Page]]
 * [[Intro to HTTP 1.1 RFC 2068]]
 
-## Module 2 - 
+## Module 2: Web Resources, Paths, HTTP Methods, Status & Headers
 * [[HTML Links and URL]]
 * [[HTTPD-Change Port]]
 * [[HTTP Capture HW]]
 * [[Telnet, NC, CURL and HTTP]]
 * [[HTTP Headers]]
 
-## Module 3 - 
+## Module 3: GET & POST
 * [[HTTP Status Code]]
 * [[GET and POST Lab]]
 * [[GET and POST Reading Review]]
