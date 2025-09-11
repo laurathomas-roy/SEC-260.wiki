@@ -18,3 +18,5 @@ This allows my server to listen on my new port, 8008! Now, I need to allow port 
 Navigating to my home page should work now using port 8008!
 
 To make the page automatically navigate through the desired port, I edited the HTML files, specifically the href URLS, to include the port. Yay!
+
+![new port](https://github.com/user-attachments/assets/2972a62b-545b-46c9-a51c-9c48c87a9148)
