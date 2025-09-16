@@ -29,3 +29,5 @@ For this assignment, we
 `sudo hostnamectl set-hostname Thomas-RoyVM`
 
 - exit!
+
+### Generating Private Keys for Both Hosts
