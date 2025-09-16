@@ -12,13 +12,17 @@ This is my Wiki for SEC-260!
 * [[Telnet, NC, CURL and HTTP]]
 * [[HTTP Headers]]
 
-## Module 3: GET & POST
+## Module 3: GET & POST, Crypto & HTTPS
 * [[HTTP Status Code]]
 * [[GET and POST Lab]]
 * [[GET and POST Reading Review]]
+* [[TLS Captures and Decode]]
+* [[TLS Assignment]]
+* [[Quiz 1 study guide]]
 
-## Module 4 - 
-* 
+## Module 4: CAs & PKI
+* [[Cert Authority Lab Prep]]
+* [[Cert Authority AI Lab]]
 
 ## Module 5 - 
 *
