@@ -2,14 +2,6 @@
 
 For this assignment, we 
 
-> definitions are from the web!
-
-# Important Terms
-* 
-
-# Important Commands
-* 
-
 # Assignment Procedure
 
 ### User creation
