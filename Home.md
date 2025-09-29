@@ -28,7 +28,7 @@ This is my Wiki for SEC-260!
 *
 
 ## Module 6 - 
-* 
+* [[assessment prep]]
 
 ## Module 7 - 
 * 
