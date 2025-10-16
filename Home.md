@@ -24,14 +24,17 @@ This is my Wiki for SEC-260!
 * [[Cert Authority Lab Prep]]
 * [[Cert Authority AI Lab]]
 
-## Module 5 - 
-*
+## Module 5: Hashes + Digital Certs
+* [[Configure Apache for HTTPS with AI]]
 
-## Module 6 - 
+## Module 6: MiTM, Decrypting TLS, Apache
 * [[assessment prep]]
+* [[Decrypting TLS via Wireshark]]
+* [[MiTM Proxy Class Activity]]
+* [[Apache: Virtual Host]]
 
-## Module 7 - 
-* 
+## Module 7: Hardening
+* [[Basic Apache Hardening]]
 
 ## Module 9 - 
 * 
