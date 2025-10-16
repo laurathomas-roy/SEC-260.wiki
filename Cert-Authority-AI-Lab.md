@@ -1,6 +1,6 @@
 # Cert Authority AI Lab
 
-For this assignment, we 
+For this assignment, we configured our CA, creating keys between the webSrv and CASrv, signing/verifying signatures, and sending the appropriate documents. We were prompted to AI-generate the steps to do so, I have modified these steps to my own wording and understanding.
 
 # Assignment Procedure
 
